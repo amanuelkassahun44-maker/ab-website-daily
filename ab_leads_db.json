@@ -1,0 +1,227 @@
+{
+  "leads": {
+    "node_730829110": {
+      "name": "St. Mary Dental Clinic",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_784693172": {
+      "name": "Bole Sub City 17 Health Center",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_873774421": {
+      "name": "Ambassador Dental Clinic",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_445313459": {
+      "name": "GG Royal Hotel",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_659241014": {
+      "name": "Bole International Hotel",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_726512062": {
+      "name": "Global Hotel",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_446766170": {
+      "name": "Ilcamineto Restaurant",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_470321670": {
+      "name": "Bilo's Pastry",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_531341948": {
+      "name": "La Parisienne",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_4577439431": {
+      "name": "Yafe Tour and Car Rent PLC",
+      "niche": "Car Rental",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_5253957922": {
+      "name": "ክላሲክ ኢትዮጵያ አስጎብኚ",
+      "niche": "Car Rental",
+      "date": "2026-12-22",
+      "grade": "WARM_REDESIGN"
+    },
+    "node_5253957923": {
+      "name": "ኤዲ ስቴሽነሪ",
+      "niche": "Car Rental",
+      "date": "2026-12-22",
+      "grade": "WARM_REDESIGN"
+    },
+    "node_800512232": {
+      "name": "Z.M. Industrial Electrical Material",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_1693014158": {
+      "name": "Addis Renaissance Stones Trading PLC - Granite and Marble",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-22",
+      "grade": "WARM_REDESIGN"
+    },
+    "node_3963879080": {
+      "name": "Sadula Beauty Salon and Spa",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_800921431": {
+      "name": "Unique Academy",
+      "niche": "Schools & Training",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_801035495": {
+      "name": "Dove Academy",
+      "niche": "Schools & Training",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_837433805": {
+      "name": "Kolfe Secondary school",
+      "niche": "Schools & Training",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_1110691820": {
+      "name": "Ghandi Hospital",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_3254550124": {
+      "name": "Dr. Emebet Higher Dental clinic",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-22",
+      "grade": "WARM_REDESIGN"
+    },
+    "node_3254639167": {
+      "name": "Dr. Tolu Duresa",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_768599389": {
+      "name": "Ghion Hotel",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_768599454": {
+      "name": "Ebenezer Hotel & Guest House",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-22",
+      "grade": "WARM_REDESIGN"
+    },
+    "node_790007931": {
+      "name": "Tedela",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_538352371": {
+      "name": "Purple Cafe",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_615669095": {
+      "name": "Zola Restaurant",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_648316193": {
+      "name": "Namrud Cafe",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_5265914021": {
+      "name": "ጁዌል ኦፍ ኢትዮጲያ አስጎብኝና የመኪና ኪራይ",
+      "niche": "Car Rental",
+      "date": "2026-12-22",
+      "grade": "WARM_REDESIGN"
+    },
+    "node_6552974885": {
+      "name": "ጄቢ የመኪና ኪራይ አገልግሎት",
+      "niche": "Car Rental",
+      "date": "2026-12-22",
+      "grade": "WARM_REDESIGN"
+    },
+    "node_6553064686": {
+      "name": "ሀላባ ኢኮ ቱሪዝም አገልግሎት",
+      "niche": "Car Rental",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_4452952090": {
+      "name": "ዕፁብ ዲዛይን",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_4570513791": {
+      "name": "Moges Sanitary-ware",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_4577407153": {
+      "name": "Apple Store",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-22",
+      "grade": "OK_SKIP"
+    },
+    "node_4583159893": {
+      "name": "ሎጋ የወንዶች አልባሳት",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-22",
+      "grade": "WARM_REDESIGN"
+    },
+    "node_844762216": {
+      "name": "Abyot Kirs Preparatory School",
+      "niche": "Schools & Training",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_844762235": {
+      "name": "Werha Yekatit Primary School",
+      "niche": "Schools & Training",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_846942764": {
+      "name": "New Millenium International Hotel and Tourism Institute",
+      "niche": "Schools & Training",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    }
+  },
+  "last_auto_date": ""
+}
