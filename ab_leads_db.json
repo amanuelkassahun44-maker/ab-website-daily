@@ -437,6 +437,96 @@
       "niche": "Schools & Training",
       "date": "2026-12-22",
       "grade": "WARM_REDESIGN"
+    },
+    "node_6136275485": {
+      "name": "ዋጋ የአይን ማዕከል",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-22",
+      "grade": "WARM_REDESIGN"
+    },
+    "node_6203078986": {
+      "name": "ኢንተርናሽናል ክሊኒካል ላቡራቶሪ International Clinical Laburatory",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_6329251387": {
+      "name": "wisdom dental clinic",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_847911025": {
+      "name": "አይቤክስ ሆቴል  Ibex Hotel",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_894039309": {
+      "name": "Life Pension No 1",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_894043304": {
+      "name": "Life Pension No 2",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_762067668": {
+      "name": "Amsterdam Bar and Restaurant",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_763956068": {
+      "name": "Rooftop Restaurant",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_776670047": {
+      "name": "Ambrosia Cafe",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_5232337323": {
+      "name": "ቶቶ ፈርኒቸር",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_5582706221": {
+      "name": "ካዲስኮ ሳሪስ",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_5792424154": {
+      "name": "ሲስ",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_4489873694": {
+      "name": "Addis Ababa science and technology university",
+      "niche": "Schools & Training",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_4611634444": {
+      "name": "Computational Science Program",
+      "niche": "Schools & Training",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_4992893527": {
+      "name": "ጊብሰን የትምህርት ስርዓቶች",
+      "niche": "Schools & Training",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
     }
   },
   "last_auto_date": "",
