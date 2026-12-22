@@ -335,6 +335,108 @@
       "niche": "Schools & Training",
       "date": "2026-12-22",
       "grade": "HOT_NO_WEBSITE"
+    },
+    "node_4956406224": {
+      "name": "ቾይዝ የሕፃናትና የታዳጊዎች ልዩ ክሊኒክ",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_4991999625": {
+      "name": "ሚና ዴንት ልዩ የጥርስ ህክምና ክሊኒክ",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_5743563121": {
+      "name": "ሲቲ ከፍተኛ ልዩ የጥርስ ህክምና ክሊኒክ",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-22",
+      "grade": "WARM_REDESIGN"
+    },
+    "node_838787480": {
+      "name": "ሜርሲ ሆቴል",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_844762228": {
+      "name": "Luhena Hotel - Cafe, Bar and Restaurant",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_847244477": {
+      "name": "Abesha Bar and Restaurant",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_683827987": {
+      "name": "Family Restaurant Debre Zeit",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_734059924": {
+      "name": "Cloud 9 Cafe and Restaurant",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_749717198": {
+      "name": "KG Corner ኬጂ ኮርነር",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_5166917324": {
+      "name": "Belay Ab Moters Plc",
+      "niche": "Car Rental",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "way_195257014": {
+      "name": "ABC Car Rental PLC",
+      "niche": "Car Rental",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_5121788322": {
+      "name": "ናሆም ፋሽን",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_5133538322": {
+      "name": "ፈረጅ የሀበሻ ልብስ",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-22",
+      "grade": "WARM_REDESIGN"
+    },
+    "node_5181408422": {
+      "name": "ታሪኩእስራኤል ፈርኒቸር እና ቤተዉበት",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_1690616971": {
+      "name": "Meserete Ediget Primary School",
+      "niche": "Schools & Training",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_1942829869": {
+      "name": "Lem Secondary School",
+      "niche": "Schools & Training",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_4183155489": {
+      "name": "ኢትዮ ፓረንትስ ት/ቤት",
+      "niche": "Schools & Training",
+      "date": "2026-12-22",
+      "grade": "WARM_REDESIGN"
     }
   },
   "last_auto_date": "",
