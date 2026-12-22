@@ -1,0 +1,39 @@
+name: AB Daily PDF Leads & Channel Post (8 AM EAT)
+on:
+  schedule:
+    - cron: '0 5 * * *'   # 05:00 UTC = 08:00 AM Ethiopia Time (ጠዋት 2:00 ሰዓት!)
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  ab_daily:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Amharic (Ethiopic) font for crisp PDF rendering
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-core
+          fc-cache -f
+      - name: Setup Google Chrome for PDF printing
+        id: setup-chrome
+        uses: browser-actions/setup-chrome@v2
+      - name: Run AB Daily PDF Leads & Channel Educational Post
+        env:
+          CHROME_PATH: ${{ steps.setup-chrome.outputs.chrome-path }}
+          AB_BOT_TOKEN: ${{ secrets.AB_BOT_TOKEN }}
+          AB_CHAT_ID: ${{ secrets.AB_CHAT_ID }}
+          AB_CHANNEL_ID: ${{ secrets.AB_CHANNEL_ID }}
+        run: python ab_cloud_daily.py
+      - name: Save updated leads & post rotation state
+        run: |
+          git config user.name "ab-daily-bot"
+          git config user.email "bot@ab-website-designing.netlify.app"
+          git add ab_leads_db.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update ab_leads_db and post index"
+            git push
+          fi
