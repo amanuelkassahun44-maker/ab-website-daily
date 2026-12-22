@@ -5,6 +5,7 @@ import html
 import time
 import ssl
 import shutil
+import hashlib
 import subprocess
 import urllib.request
 import urllib.parse
@@ -19,14 +20,18 @@ except Exception:
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DB_FILE = os.path.join(BASE_DIR, "ab_leads_db.json")
-EAT = timezone(timedelta(hours=3))
+EAT = timezone(timedelta(hours=3))  # Ethiopia Time (UTC+3)
 
 # ============================================================================
-# AB WEBSITE DESIGNING & MANAGEMENT — CLOUD DAILY ENGINE (PDF + CHANNEL POST)
-# Job 1: Sends ONLY ONE clean Amharic PDF lead report to YOUR private chat
-# Job 2: Posts ONE rotating educational, customer-attracting post to your
-#        AB Website Designing Telegram Channel every day at 8:00 AM EAT!
-# Secrets are loaded STRICTLY from GitHub Secrets / Environment Variables.
+# AB WEBSITE DESIGNING & MANAGEMENT — CLOUD DAILY ENGINE v2.0
+# Features:
+#   - Clean footer spacing (Website | Phone+Telegram | Hashtags)
+#   - Starting price updated everywhere to 10,500 ETB (10,500 / 15,000 / 20,000)
+#   - 30 unique educational posts + SHA-256 anti-duplicate lock (NEVER repeats!)
+#   - Optional infinite fresh posts via free NVIDIA_API_KEY or GEMINI_API_KEY
+#   - Sends ONLY 1 clean Amharic PDF lead report to your private chat (no spam!)
+#   - Exact Telegram HTTP error logging for fast debugging
+# Zero external pip packages! Secrets strictly from GitHub Secrets / Env Vars.
 # ============================================================================
 
 AGENCY_INFO = {
@@ -34,16 +39,19 @@ AGENCY_INFO = {
     "website": "https://ab-website-designing.netlify.app/",
     "phones": "0943872144 / 0938307609",
     "telegram": "@Bi44ruk / @ABCrater1",
+    "start_price": "10,500",
 }
 
 AB_BOT_TOKEN = os.environ.get("AB_BOT_TOKEN", "").strip()
 AB_CHAT_ID = os.environ.get("AB_CHAT_ID", "").strip()
 AB_CHANNEL_ID = os.environ.get("AB_CHANNEL_ID", "").strip()
+NVIDIA_API_KEY = os.environ.get("NVIDIA_API_KEY", "").strip()   # Optional (free from build.nvidia.com)
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()   # Optional
 LEADS_PER_NICHE = int(os.environ.get("LEADS_PER_NICHE", "3"))
 
 ADDIS_OVERPASS_BBOX = "8.90,38.68,9.08,38.87"
 ADDIS_NOMINATIM_VIEWBOX = "38.68,8.90,38.87,9.08"
-APP_UA = "ABWebDailyEngine/1.0 (+https://ab-website-designing.netlify.app/)"
+APP_UA = "ABWebDailyEngine/2.0 (+https://ab-website-designing.netlify.app/)"
 
 OVERPASS_ENDPOINTS = [
     "https://overpass.openstreetmap.fr/api/interpreter",
@@ -59,12 +67,12 @@ NICHE_QUERIES = {
     "6": ("Schools & Training", "ትምህርት ቤቶችና ማሰልጠኛዎች", '["amenity"~"school|college|language_school"]', ["school Addis Ababa", "college Addis Ababa"]),
 }
 
-# 15 Rotating Educational & Customer-Attracting Channel Posts (Zero invented stats!)
+# 30 Unique, Non-Repetitive Educational Posts (All updated to 10,500 ETB!)
 EDUCATIONAL_POSTS = [
     (
         "💡 ድርጅትዎ በGoogle Maps ላይ አድራሻ ብቻ ነው ያለው? ዌብሳይት ሲታከልበት ምን ይቀየራል?\n\n"
         "አንድ ደንበኛ Google Maps ላይ ሱቅ፣ ክሊኒክ ወይም ካፌ ሲፈልግ፣ ዌብሳይት ያለውን ድርጅት ከሌለው በበለጠ ያምነዋል — ምክንያቱም እቃዎቹን፣ አገልግሎቶቹንና ስልኩን ወዲያውኑ ያያል!\n\n"
-        "በ AB Website Designing & Management ዘመናዊ ዌብሳይት ከGoogle Maps ምዝገባ ጋር ከ9,500 ብር ጀምሮ እንገነባለን።"
+        "በ AB Website Designing & Management ዘመናዊ ዌብሳይት ከGoogle Maps ምዝገባ ጋር ከ10,500 ብር ጀምሮ እንገነባለን።"
     ),
     (
         "📱 ለምንድን ነው በቴሌግራም እና በቲክቶክ ብቻ እቃ መለጠፍ የማይበቃው?\n\n"
@@ -82,7 +90,7 @@ EDUCATIONAL_POSTS = [
     (
         "⏱️ የዌብሳይት ፍጥነት ሽያጭዎን እንዴት ይነካል?\n\n"
         "በሞባይል ስልክ የሚገባ ደንበኛ ቀርፋፋ ዌብሳይት አይጠብቅም — ከ3 ሰከንድ በላይ ከዘገየ ዘግቶት ወደ ተወዳዳሪዎ ይሄዳል!\n\n"
-        "እኛ የምንገነባቸው ዌብሳይቶች 'Mobile-First' ተደርገው ስለሚነደፉ በኢትዮጵያ ኢንተርኔት ላይ እንኳን በፍጥነት ይከፈታሉ!"
+        "እኛ የምንገነባቸው ዌብሳይቶች 'Mobile-First' ተደርገው ስለሚነደፉ በኢትዮጵያ ኢንተርኔት ላይ እንኳን በፍጥነት ይከፈታሉ — ከ10,500 ብር ጀምሮ!"
     ),
     (
         "🏗️ ለማሽነሪ፣ ለውሃ ቁፋሮ እና ለኮንስትራክሽን ድርጅቶች ጠቃሚ ምክር!\n\n"
@@ -97,7 +105,7 @@ EDUCATIONAL_POSTS = [
     (
         "🏥 የክሊኒክ፣ የጥርስ ህክምና እና የውበት ሳሎን ባለቤቶች!\n\n"
         "ብዙ ደንበኞች ቀጠሮ ለመያዝ የሚፈልጉት ማታ ከስራ ሰዓት ውጪ ወይም እሁድ ነው — ስልክ በማይነሳበት ሰዓት!\n\n"
-        "የ24 ሰዓት የኦንላይን ቀጠሮ መያዣ ዌብሳይት ሲኖርዎት፣ እርስዎ እረፍት ላይ እያሉም ደንበኞች ቀንና ሰዓት መርጠው ይመዘገባሉ!"
+        "የ24 ሰዓት የኦንላይን ቀጠሮ መያዣ ዌብሳይት ሲኖርዎት፣ እርስዎ እረፍት ላይ እያሉም ደንበኞች ቀንና ሰዓት መርጠው ይመዘገባሉ — ከ10,500 ብር ጀምሮ!"
     ),
     (
         "🔐 ዌብሳይት ሲያሰሩ ሁልጊዜ መፈተሽ ያለብዎት 3 የደህንነት ነጥቦች!\n\n"
@@ -109,7 +117,7 @@ EDUCATIONAL_POSTS = [
     (
         "🏠 በሶሻል ሚዲያ ብቻ ንግድዎን መገንባት ማለት 'በኪራይ መሬት ላይ ቤት መስራት' ነው!\n\n"
         "የማህበራዊ ሚዲያ ገጽዎ በአንድ ቀን ሊዘጋ ወይም እይታው ሊቀንስ ይችላል። የራስዎ ዌብሳይት ግን ማንም የማይዘጋው የራስዎ ዲጂታል ንብረት ነው!\n\n"
-        "ዛሬውኑ የራስዎን ቋሚ ዌብሳይት ከ9,500 ብር ጀምሮ ያስገንቡ!"
+        "ዛሬውኑ የራስዎን ቋሚ ዌብሳይት ከ10,500 ብር ጀምሮ ያስገንቡ!"
     ),
     (
         "💳 በኢትዮጵያ በዌብሳይት ላይ ትዕዛዝ ለመቀበል ምርጡ መንገድ የትኛው ነው?\n\n"
@@ -134,7 +142,7 @@ EDUCATIONAL_POSTS = [
     ),
     (
         "📊 3ቱ የAB Website Designing የ2026 ግልጽ ፓኬጆች፦\n\n"
-        "🥉 መነሻ (Starter) — 9,500 ብር\n"
+        "🥉 መነሻ (Starter) — 10,500 ብር\n"
         "   ለክሊኒክ፣ ሳሎን፣ ውሃ ቁፋሮና አገልግሎት ሰጪዎች (2 ቋንቋ + Google Maps + 10 ፎቶ)\n\n"
         "🥈 ፕሮፌሽናል (Pro ⭐) — 15,000 ብር\n"
         "   ለሱቆች፣ ማሽነሪ፣ ካፌ (QR ሜኑ) እና መኪና ኪራይ (30 እቃዎች + 4 ቋንቋ + ዋጋ/ፕሮፎርማ ማስያ)\n\n"
@@ -146,6 +154,89 @@ EDUCATIONAL_POSTS = [
         "ከ5 ዓመት በፊት የተሰራ ዌብሳይት በዘመናዊ ስልኮች ላይ ይዛባል፣ ደንበኛም አይስብም።\n\n"
         "አሮጌውን ዌብሳይትዎን ሳይጠፋ በአዲስ ዘመናዊ ዲዛይን፣ በፈጣን ፍጥነትና በሙሉ የሞባይል ምቾት እናድስልዎታለን!"
     ),
+    (
+        "🌍 ዌብሳይት ለአስመጪና ላኪዎች (Import / Export) ምን ጥቅም አለው?\n\n"
+        "የውጭ ሀገር አቅራቢዎችና ገዢዎች ከእርስዎ ጋር ውል ከመፈራረማቸው በፊት መጀመሪያ የሚጠይቁት የድርጅትዎን ዌብሳይት ነው!\n\n"
+        "በእንግሊዝኛና በአማርኛ የተሰራ ዘመናዊ ዌብሳይት የድርጅትዎን ዓለም አቀፍ ተአማኒነት ይገነባል — ከ10,500 ብር ጀምሮ!"
+    ),
+    (
+        "🌙 እርስዎ ማታ ተኝተው እያለ የሚሸጥ ሰራተኛ አለዎት?\n\n"
+        "የስልክ መልስ የሚሰጠው ሰራተኛዎ ማታ ቤቱ ይሄዳል፤ ዌብሳይትዎ ግን 24 ሰዓት፣ 365 ቀን ሳይደክም እቃዎችዎን እያሳየ የሀገር ውስጥና የዲያስፖራ ትዕዛዝ ይቀበላል!"
+    ),
+    (
+        "🏢 የሪል እስቴት ሽያጭ ወኪሎች፦ የቤት ገዢዎችን በስልክ ማስረዳት ደክሞዎታል?\n\n"
+        "በውስጡ የቅድመ-ክፍያና የወርሃዊ ክፍያ ማስያ (Payment Calculator) ያለው ዘመናዊ ዌብሳይት ሲኖርዎት፣ ደንበኛው በስልኩ ዋጋውን አስልቶ ዝግጁ ሆኖ ይደውልልዎታል!"
+    ),
+    (
+        "📸 ፎቶዎችዎን በጨለማ ስልክ ከመለጠፍ ንጹህ ዌብሳይት ላይ ማቅረብ ለምን ያዋጣል?\n\n"
+        "በአንድ የቴሌግራም መስኮት የተዘበራረቁ ፎቶዎች ደንበኛን ያሰለቻሉ። በጥራት የተደራጀ የምርት ካታሎግ (Catalog) ዌብሳይት ግን የእቃዎን ዋጋና ጥራት ከፍ ያደርገዋል!"
+    ),
+    (
+        "🎓 ለትምህርት ቤቶች እና ለማሰልጠኛ ተቋማት ጠቃሚ መረጃ!\n\n"
+        "ወላጆችና ተማሪዎች ስለ ኮርሶች፣ የምዝገባ ቀን እና ዋጋ ለማወቅ ሁልጊዜ በአካል መምጣት አያስፈልጋቸውም። የኦንላይን መመዝገቢያ ቅጽ ያለው ዌብሳይት የቢሮዎን ስራ በእጅጉ ያቀላል!"
+    ),
+    (
+        "🤔 'የራሴ ዌብሳይት ሲኖረኝ ዋጋ ስቀይር እንዴት ነው?' ብለው ያስባሉ?\n\n"
+        "ሁለት ቀላል አማራጮች አሉን፦\n"
+        "1. በሚስጥር ቁጥርዎ በስልክዎ እየገቡ እቃና ዋጋ የሚቀይሩበት (Admin Panel)!\n"
+        "2. ወይም እኛው በ24/7 የዌብሳይት አስተዳደር አገልግሎታችን በደቂቃዎች ውስጥ እንቀይርልዎታለን!"
+    ),
+    (
+        "❓ ለምን 'FAQ (ተደጋጋሚ ጥያቄዎች)' ክፍል በዌብሳይትዎ ውስጥ መኖር አለበት?\n\n"
+        "ደንበኞች በቀን 50 ጊዜ የሚጠይቋቸውን ተመሳሳይ ጥያቄዎች ('አድራሻችሁ የት ነው?', 'በክፍለ-ሀገር ትልካላችሁ?', 'ዋጋው ስንት ነው?') ዌብሳይትዎ ራሱ ሲመልስልዎት፣ የእርስዎ ጊዜ ለትላልቅ ሽያጮች ይተርፋል!"
+    ),
+    (
+        "⚖️ ለህግ፣ ለኦዲት እና ለምክር አገልግሎት ቢሮዎች!\n\n"
+        "የባለሙያ አገልግሎት የሚገዛ ደንበኛ የቢሮዎን ታማኝነት የሚለካው በመጀመሪያ እይታ ነው። ንጹህና ፕሮፌሽናል ዌብሳይት ከሌሎች ተወዳዳሪዎች ጎልተው እንዲታዩ ያደርጋል — ከ10,500 ብር ጀምሮ!"
+    ),
+    (
+        "📍 'Domain' እና 'Hosting' ምንድን ናቸው? በቀላሉ እንረዳቸው!\n\n"
+        "• Domain (.com / .et) = የሱቅዎ ስምና አድራሻ ነው።\n"
+        "• Hosting = ዌብሳይትዎ 24 ሰዓት የሚቀመጥበት መሬት ነው።\n"
+        "• ዌብሳይቱ = ውብ የሆነው ህንፃዎና እቃዎችዎ ናቸው!\n\n"
+        "ሁሉንም ውጣ ውረድ ሳይጨነቁ እኛው አንድ ላይ አዘጋጅተን እናስረክብዎታለን!"
+    ),
+    (
+        "🔎 ሰዎች በGoogle ላይ 'በአቅራቢያዬ ያለ...' ብለው ሲፈልጉ እርስዎን ያገኙዎታል?\n\n"
+        "የድርጅትዎ ዌብሳይት ከSEO (Search Engine Optimization) እና ከGoogle Maps ጋር ሲገናኝ፣ አካባቢዎ ላይ ያሉ አዳዲስ ደንበኞች ስልክዎንና አቅጣጫዎን በቀላሉ ያገኛሉ!"
+    ),
+    (
+        "🚀 ለአዲስ ጀማሪ ቢዝነሶች (Startups) የመጀመሪያው ትልቅ እርምጃ!\n\n"
+        "ትልቅ ቢሮና ውድ ማስታወቂያ ከማውጣትዎ በፊት፣ የራስዎ ዘመናዊ ዌብሳይት ሲኖርዎት ንግድዎ ትልቅ፣ ቋሚ እና አስተማማኝ መስሎ ይታያል። በ10,500 ብር መነሻ ፓኬጅ ዛሬውኑ ይጀምሩ!"
+    ),
+    (
+        "🪑 የፈርኒቸር፣ የኤሌክትሮኒክስ እና የግንባታ እቃ መሸጫዎች!\n\n"
+        "ውድ እቃ የሚገዛ ደንበኛ መጀመሪያ በስልኩ ዲዛይኑን፣ ልኬቱንና መረጃውን ማየት ይፈልጋል። ሁሉም እቃዎችዎ በምድብ ተደርድረው የሚታዩበት የካታሎግ ዌብሳይት ሽያጭዎን ያፋጥናል!"
+    ),
+    (
+        "🎯 ለምን ዌብሳይት እና ቴሌግራም አብረው ሲሰሩ ምርጥ ውጤት ያመጣሉ?\n\n"
+        "• ዌብሳይቱ = እቃዎን በንጽህና ያሳያል፣ እምነት ይገነባል፣ ከGoogle ደንበኛ ያመጣል።\n"
+        "• ቴሌግራምዎ = ደንበኛው የመረጠውን እቃ በ1 ንክኪ ወደ እርስዎ ልኮ በፍጥነት ይገበያያል!\n\n"
+        "AB Website Designing ሁለቱንም በአንድ ላይ ያገናኝልዎታል!"
+    ),
+    (
+        "🛡️ ለሆቴሎች እና ጌስት ሃውሶች፦ የደላላ ኮሚሽን ይቀንሱ!\n\n"
+        "ደንበኞች በቀጥታ በራስዎ ዌብሳይት ላይ ክፍሎችዎን አይተው ሲያዙ፣ ከሶስተኛ ወገን የኮሚሽን ወጪ ይድናሉ፤ ትርፍዎም ሙሉ በሙሉ የእርስዎ ይሆናል!"
+    ),
+    (
+        "✨ ዌብሳይት ሲያሰሩ 'ዋጋው' ብቻ ሳይሆን 'ጥራቱና ቀጣይ ድጋፉ' ወሳኝ ነው!\n\n"
+        "በ AB Website Designing & Management — ከዲዛይን ናሙና ጀምሮ እስከ Google Maps ምዝገባና ቀጣይ አስተዳደር ድረስ ከጎንዎ እንቆማለን።\n\n"
+        "መነሻ ዋጋ፦ 10,500 ብር ብቻ (መጀመሪያ ዲዛይኑን በነጻ ያያሉ!)።"
+    ),
+]
+
+# Dynamic creative topics used if optional NVIDIA_API_KEY / GEMINI_API_KEY is added (infinite never-repeating posts!)
+FRESH_AI_TOPICS = [
+    "Why Addis Ababa clinics & dental centers benefit from 24/7 appointment booking websites",
+    "How Ethiopian cafes save money and impress foreign guests with 4-language QR menus",
+    "Why importers & machinery suppliers win bigger contracts with an official Proforma website",
+    "Simple explanation of SSL/HTTPS security for Ethiopian business owners",
+    "How combining a fast mobile website with Telegram checkout increases orders without commissions",
+    "Why slow websites lose mobile shoppers in Ethiopia and how mobile-first design fixes it",
+    "How local bakeries, florists, and gift shops attract holiday and Diaspora orders with a website",
+    "Why schools and training institutes simplify registration with an online inquiry form",
+    "How real estate agents filter serious buyers using an interactive down-payment calculator website",
+    "How a clean website + Google Business Profile builds trust for new Ethiopian startups",
 ]
 
 
@@ -153,8 +244,19 @@ def now_eat():
     return datetime.now(EAT)
 
 
+def text_hash(s):
+    return hashlib.sha256((s or "").strip().encode("utf-8")).hexdigest()[:16]
+
+
 def load_db():
-    default = {"leads": {}, "last_pdf_date": "", "last_post_date": "", "post_index": 0}
+    default = {
+        "leads": {},
+        "last_pdf_date": "",
+        "last_post_date": "",
+        "post_index": 0,
+        "used_post_hashes": [],
+        "used_ai_topics": [],
+    }
     if os.path.exists(DB_FILE):
         try:
             with open(DB_FILE, "r", encoding="utf-8") as f:
@@ -172,7 +274,7 @@ def save_db(db):
         json.dump(db, f, ensure_ascii=False, indent=2)
 
 
-# --- OSM LEAD COLLECTION (FR OVERPASS #1 + NOMINATIM BACKUP) ---
+# --- OSM LEAD COLLECTION ---
 def fetch_via_overpass(tag_filter):
     query = (
         f"[out:json][timeout:25];"
@@ -292,17 +394,20 @@ def audit_website(raw_url):
 
 
 def build_message(name, niche_am, audit):
+    sp = AGENCY_INFO["start_price"]
     if audit["grade"] == "HOT_NO_WEBSITE":
         opening = f"ሰላም! የ {name}ን ({niche_am}) አገልግሎት አይተን በጣም ወደድነው። ነገር ግን ኦፊሴላዊ ዌብሳይት አለመኖሩ አዲስ ደንበኛ እያሳጣዎት ነው።"
-        offer = "በሞባይል ፈጣን ዌብሳይት ከGoogle Maps ጋር ከ9,500 ብር ጀምሮ እንገነባለን!"
+        offer = f"በሞባይል ፈጣን ዌብሳይት ከGoogle Maps ጋር ከ{sp} ብር ጀምሮ እንገነባለን!"
     else:
         opening = f"ሰላም! የ {name}ን ዌብሳይት ፈትሸን ነበር፤ አሁን ያለው ላይ ችግር ታይቷል፦ {audit['summary']}።"
-        offer = "አሮጌውን ዌብሳይትዎን በፈጣንና ማራኪ ዲዛይን ከ9,500 ብር ጀምሮ እናድስልዎታለን!"
+        offer = f"አሮጌውን ዌብሳይትዎን በፈጣንና ማራኪ ዲዛይን ከ{sp} ብር ጀምሮ እናድስልዎታለን!"
     return (
-        f"{opening}\n"
+        f"{opening}\n\n"
         f"በ {AGENCY_INFO['name']} (We Create, We Manage) — {offer}\n"
-        f"🎁 መጀመሪያ ዲዛይኑን በነጻ ሰርተን በስልክዎ እናሳይዎታለን!\n"
-        f"🌐 {AGENCY_INFO['website']} | 📞 {AGENCY_INFO['phones']} | ✈️ {AGENCY_INFO['telegram']}"
+        f"🎁 መጀመሪያ ዲዛይኑን በነጻ ሰርተን በስልክዎ እናሳይዎታለን!\n\n"
+        f"🌐 {AGENCY_INFO['website']}\n\n"
+        f"📞 {AGENCY_INFO['phones']}\n"
+        f"✈️ {AGENCY_INFO['telegram']}"
     )
 
 
@@ -410,7 +515,7 @@ def generate_pdf_report(today, rows, niche_summary):
 <body>
   <div class="header">
     <h1>🎯 AB Website Designing &amp; Management — የዕለቱ ደንበኞች ሪፖርት</h1>
-    <div class="sub">ቀን፦ {html.escape(today)} | አዲስ አበባ | We Create, We Manage | {html.escape(AGENCY_INFO['phones'])}</div>
+    <div class="sub">ቀን፦ {html.escape(today)} | አዲስ አበባ | መነሻ ዋጋ፦ {AGENCY_INFO['start_price']} ብር | {html.escape(AGENCY_INFO['phones'])}</div>
     <div class="stats">
       <div class="stat-box">ጠቅላላ አዳዲስ፦ <b>{len(rows)}</b></div>
       <div class="stat-box">🔥 ዌብሳይት የሌላቸው (HOT)፦ <b>{hot_count}</b></div>
@@ -445,7 +550,7 @@ def generate_pdf_report(today, rows, niche_summary):
     return html_path, "text/html; charset=utf-8"
 
 
-# --- TELEGRAM SENDERS (WITH AUTO-RETRY) ---
+# --- TELEGRAM SENDERS (WITH EXACT HTTP ERROR LOGGING!) ---
 def send_telegram_text(token, chat_id, text):
     if not token or not chat_id:
         return False
@@ -456,6 +561,10 @@ def send_telegram_text(token, chat_id, text):
         try:
             with urllib.request.urlopen(req, timeout=30) as resp:
                 return resp.status == 200
+        except urllib.error.HTTPError as e:
+            err_body = e.read().decode("utf-8", errors="ignore")
+            print(f"❌ sendMessage HTTP {e.code} (chat_id={chat_id}): {err_body}")
+            return False
         except Exception as e:
             print(f"⚠️ sendMessage retry {attempt}/3: {e}")
             time.sleep(2)
@@ -495,10 +604,89 @@ def send_telegram_document(token, chat_id, file_path, mime_type="application/pdf
         try:
             with urllib.request.urlopen(req, timeout=45) as resp:
                 return resp.status == 200
+        except urllib.error.HTTPError as e:
+            err_body = e.read().decode("utf-8", errors="ignore")
+            print(f"❌ sendDocument HTTP {e.code} (chat_id={chat_id}): {err_body}")
+            return False
         except Exception as e:
             print(f"⚠️ sendDocument retry {attempt}/3: {e}")
             time.sleep(2.5)
     return False
+
+
+# --- OPTIONAL INFINITE AI POST GENERATOR (WHEN ALL 30 CURATED POSTS ARE USED) ---
+def generate_fresh_ai_post(db):
+    used_topics = set(db.get("used_ai_topics", []))
+    topic = None
+    for t in FRESH_AI_TOPICS:
+        if t not in used_topics:
+            topic = t
+            break
+    if not topic:
+        topic = f"Fresh practical tip #{len(used_topics) + 1} for Ethiopian small businesses to grow sales with a modern website"
+
+    prompt = (
+        f"Write ONE short, engaging, educational Amharic Telegram channel post (max 420 characters, NO invented statistics, "
+        f"NO hashtags, NO phone numbers, NO links) for 'AB Website Designing & Management' in Addis Ababa. "
+        f"Topic: {topic}. Mention naturally that modern websites start from 10,500 ETB (10,500 ብር). "
+        f"Include 1 fitting emoji in the headline. Output ONLY the Amharic post body."
+    )
+
+    if NVIDIA_API_KEY:
+        try:
+            payload = json.dumps({
+                "model": "deepseek-ai/deepseek-v3",
+                "messages": [{"role": "user", "content": prompt}],
+                "temperature": 0.7,
+                "max_tokens": 350,
+            }).encode("utf-8")
+            req = urllib.request.Request(
+                "https://integrate.api.nvidia.com/v1/chat/completions",
+                data=payload,
+                headers={"Content-Type": "application/json", "Authorization": f"Bearer {NVIDIA_API_KEY}", "Connection": "close"},
+            )
+            with urllib.request.urlopen(req, timeout=25) as resp:
+                txt = json.loads(resp.read().decode("utf-8"))["choices"][0]["message"]["content"].strip()
+                if len(txt) >= 60:
+                    db.setdefault("used_ai_topics", []).append(topic)
+                    return txt
+        except Exception as e:
+            print(f"⚠️ NVIDIA AI post gen skipped: {e}")
+
+    if GEMINI_API_KEY:
+        try:
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={GEMINI_API_KEY}"
+            payload = json.dumps({"contents": [{"parts": [{"text": prompt}]}]}).encode("utf-8")
+            req = urllib.request.Request(url, data=payload, headers={"Content-Type": "application/json", "Connection": "close"})
+            with urllib.request.urlopen(req, timeout=25) as resp:
+                txt = json.loads(resp.read().decode("utf-8"))["candidates"][0]["content"]["parts"][0]["text"].strip()
+                if len(txt) >= 60:
+                    db.setdefault("used_ai_topics", []).append(topic)
+                    return txt
+        except Exception as e:
+            print(f"⚠️ Gemini AI post gen skipped: {e}")
+
+    return None
+
+
+def pick_unique_channel_post(db):
+    """Guarantees ZERO repeated posts using SHA-256 hash tracking!"""
+    used = set(db.get("used_post_hashes", []))
+
+    # 1. Pick the next never-used post from the 30 curated posts
+    for body in EDUCATIONAL_POSTS:
+        h = text_hash(body)
+        if h not in used:
+            return body, h
+
+    # 2. All 30 curated posts used -> generate a brand-new unique post via free AI API if configured!
+    ai_body = generate_fresh_ai_post(db)
+    if ai_body:
+        h = text_hash(ai_body)
+        if h not in used:
+            return ai_body, h
+
+    return None, None
 
 
 # --- JOB 1: PDF LEAD REPORT ONLY (ZERO CLUTTER!) ---
@@ -569,27 +757,31 @@ def run_pdf_leads_job(db):
         db["last_pdf_date"] = today
 
 
-# --- JOB 2: ONE EDUCATIONAL, CUSTOMER-ATTRACTING POST TO AB CHANNEL ---
+# --- JOB 2: UNIQUE EDUCATIONAL CHANNEL POST (EXACT CLEAN SPACING!) ---
 def run_channel_educational_post(db):
     if not AB_CHANNEL_ID:
         print("ℹ️ AB_CHANNEL_ID not set — skipping channel post.")
         return
-    today = now_eat().strftime("%Y-%m-%d")
-    idx = int(db.get("post_index", 0)) % len(EDUCATIONAL_POSTS)
-    body = EDUCATIONAL_POSTS[idx]
+
+    body, post_hash = pick_unique_channel_post(db)
+    if not body:
+        print("ℹ️ All 30 curated posts already published! Add NVIDIA_API_KEY or GEMINI_API_KEY secret for infinite fresh AI posts.")
+        return
+
     full_post = (
         f"{body}\n\n"
         f"━━━━━━━━━━━━━━━━━━\n"
-        f"🌐 {AGENCY_INFO['website']}\n"
+        f"🌐 {AGENCY_INFO['website']}\n\n"
         f"📞 {AGENCY_INFO['phones']}\n"
-        f"✈️ {AGENCY_INFO['telegram']}\n"
+        f"✈️ {AGENCY_INFO['telegram']}\n\n"
         f"#ABWebsiteDesigning #WebDesignEthiopia #AddisAbabaBusiness #አዲስአበባ"
     )
     ok = send_telegram_text(AB_BOT_TOKEN, AB_CHANNEL_ID, full_post)
-    print(f"📣 Channel educational post #{idx + 1}: {'✅ POSTED' if ok else '❌ FAILED'}")
+    print(f"📣 Channel unique post ({post_hash}): {'✅ POSTED' if ok else '❌ FAILED'}")
     if ok:
-        db["post_index"] = (idx + 1) % len(EDUCATIONAL_POSTS)
-        db["last_post_date"] = today
+        db.setdefault("used_post_hashes", []).append(post_hash)
+        db["post_index"] = len(db["used_post_hashes"])
+        db["last_post_date"] = now_eat().strftime("%Y-%m-%d")
 
 
 def main():
@@ -598,7 +790,7 @@ def main():
         sys.exit(1)
 
     db = load_db()
-    print(f"🚀 AB Cloud Daily Engine started ({now_eat().strftime('%Y-%m-%d %H:%M EAT')})")
+    print(f"🚀 AB Cloud Daily Engine v2.0 started ({now_eat().strftime('%Y-%m-%d %H:%M EAT')})")
     run_pdf_leads_job(db)
     run_channel_educational_post(db)
     save_db(db)
