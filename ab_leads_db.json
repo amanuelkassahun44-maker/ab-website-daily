@@ -629,10 +629,106 @@
       "niche": "Schools & Training",
       "date": "2026-12-22",
       "grade": "HOT_NO_WEBSITE"
+    },
+    "node_845055403": {
+      "name": "Blue & White Clinic",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_846942797": {
+      "name": "Merry Hope Medium Clinic",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_1110429627": {
+      "name": "Swedish Clinic",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_1697805261": {
+      "name": "Ambassador Hotel Bole",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_1697805262": {
+      "name": "Hawi Hotel",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_1697805263": {
+      "name": "Jupiter international (Bole)",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-22",
+      "grade": "OK_SKIP"
+    },
+    "node_1701593747": {
+      "name": "Omedla Hotel",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_838787578": {
+      "name": "Daily coffee",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_844577684": {
+      "name": "Alem Buna",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_844577702": {
+      "name": "Kokeb",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_776670186": {
+      "name": "Dinke Traditinal",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_784693190": {
+      "name": "London Collection Shop",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_784693194": {
+      "name": "MAKRI's KIDS and Maternity",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_445313466": {
+      "name": "Unity University",
+      "niche": "Schools & Training",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_445313467": {
+      "name": "CPU College",
+      "niche": "Schools & Training",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_463219668": {
+      "name": "Bethel Medical College",
+      "niche": "Schools & Training",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
     }
   },
   "last_auto_date": "",
   "last_pdf_date": "",
-  "last_post_date": "",
-  "post_index": 0
+  "last_post_date": "2026-12-22",
+  "post_index": 1
 }
