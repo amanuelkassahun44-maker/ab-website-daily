@@ -725,10 +725,104 @@
       "niche": "Schools & Training",
       "date": "2026-12-22",
       "grade": "HOT_NO_WEBSITE"
+    },
+    "node_1110429707": {
+      "name": "Panorama Clinic",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_1435213269": {
+      "name": "Marie Stops Clinic",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_1592292216": {
+      "name": "Sunshine Clinic",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_2036233508": {
+      "name": "Tiga Hotel",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_2047703667": {
+      "name": "Vila Dize Enze Guest house",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_2047735852": {
+      "name": "Bete Abrham Hotel",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_852868558": {
+      "name": "Beemnet Bar & Reastaurant",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_445313461": {
+      "name": "Eliston Hotel",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_445331876": {
+      "name": "Red Roof",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_784693200": {
+      "name": "Hurry Fashion",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_787096250": {
+      "name": "B2K ladies",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_790008161": {
+      "name": "Kraod",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_742622742": {
+      "name": "Hibret Machin Tools Enginering Complex",
+      "niche": "Schools & Training",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_838832131": {
+      "name": "Mackmillan Accademy",
+      "niche": "Schools & Training",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_1592429618": {
+      "name": "GAGE Technology and Business College",
+      "niche": "Schools & Training",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
     }
   },
   "last_auto_date": "",
-  "last_pdf_date": "",
+  "last_pdf_date": "2026-12-22",
   "last_post_date": "2026-12-22",
-  "post_index": 1
+  "post_index": 1,
+  "used_post_hashes": [
+    "cc0e053e17512260"
+  ],
+  "used_ai_topics": []
 }
