@@ -527,6 +527,108 @@
       "niche": "Schools & Training",
       "date": "2026-12-22",
       "grade": "HOT_NO_WEBSITE"
+    },
+    "node_6603528407": {
+      "name": "Dr. Qunzhem Liu Dental Special Clinic",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_470321671": {
+      "name": "Senay Medical Center",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_800904452": {
+      "name": "Selihom Clinic",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_1435174663": {
+      "name": "Soramba Hotel",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_1594538584": {
+      "name": "Lido Hotel",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_1697757615": {
+      "name": "Meridian Hotel",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_814733487": {
+      "name": "Oslo | ኦስሎ ካፌ",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_837433734": {
+      "name": "Tigest",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_838787451": {
+      "name": "Nasa Cafe",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_446766198": {
+      "name": "Reem Trading",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_775683833": {
+      "name": "Dan",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_776670182": {
+      "name": "Betty's Fashion",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_5241071921": {
+      "name": "Alpha music school",
+      "niche": "Schools & Training",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_5428840326": {
+      "name": "Addis Ababa University, School of commerce",
+      "niche": "Schools & Training",
+      "date": "2026-12-22",
+      "grade": "WARM_REDESIGN"
+    },
+    "node_5515662123": {
+      "name": "Micro Link  Information Technology College",
+      "niche": "Schools & Training",
+      "date": "2026-12-22",
+      "grade": "OK_SKIP"
+    },
+    "node_5907096985": {
+      "name": "ፍሊፐር አለምአቀፍ ትምህርት ቤት",
+      "niche": "Schools & Training",
+      "date": "2026-12-22",
+      "grade": "OK_SKIP"
+    },
+    "node_6055245990": {
+      "name": "አቡነ ጎርጎርዮስ ት/ቤት Abune Gorgorios School",
+      "niche": "Schools & Training",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
     }
   },
   "last_auto_date": "",
