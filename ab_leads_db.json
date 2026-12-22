@@ -221,7 +221,124 @@
       "niche": "Schools & Training",
       "date": "2026-12-22",
       "grade": "HOT_NO_WEBSITE"
+    },
+    "node_3254639168": {
+      "name": "Gojeb Dental Clinic",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_4554091892": {
+      "name": "ቢሃም ልዩ የህፃናት ክሊንክ",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_4887293724": {
+      "name": "Washington Medical center",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-22",
+      "grade": "WARM_REDESIGN"
+    },
+    "node_790008096": {
+      "name": "Queens",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_790008135": {
+      "name": "National",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_790008149": {
+      "name": "Wegagen Hotel",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_677510163": {
+      "name": "Blues café",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_677510164": {
+      "name": "Lombardia",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_677510172": {
+      "name": "New York Cafe & Restaurant",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_6611768086": {
+      "name": "ጄቢ የመኪና ኪራይ አገልግሎት",
+      "niche": "Car Rental",
+      "date": "2026-12-22",
+      "grade": "OK_SKIP"
+    },
+    "node_7566863385": {
+      "name": "ብስሬ ራይድ",
+      "niche": "Car Rental",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_1435213278": {
+      "name": "Gize Transit and Transport Plc",
+      "niche": "Car Rental",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_1667509510": {
+      "name": "stadtmobil CarSharing-Station",
+      "niche": "Car Rental",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_4583175689": {
+      "name": "ሎጋ የወንዶች አልባሳት",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-22",
+      "grade": "WARM_REDESIGN"
+    },
+    "node_4587238584": {
+      "name": "EDEN Sweater Garments",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_4730058393": {
+      "name": "Mule ceramic",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_846942809": {
+      "name": "Madela Distance Education Academy",
+      "niche": "Schools & Training",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_878746538": {
+      "name": "Nazareth School",
+      "niche": "Schools & Training",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_878746541": {
+      "name": "Creative Videography Training Institute",
+      "niche": "Schools & Training",
+      "date": "2026-12-22",
+      "grade": "HOT_NO_WEBSITE"
     }
   },
-  "last_auto_date": ""
+  "last_auto_date": "",
+  "last_pdf_date": "",
+  "last_post_date": "",
+  "post_index": 0
 }
