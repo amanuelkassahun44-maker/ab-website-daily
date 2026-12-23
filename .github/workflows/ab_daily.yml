@@ -1,10 +1,11 @@
 name: AB Daily PDF Leads & Channel Post (8 AM EAT)
+
 on:
-  schedule:
-    - cron: '0 5 * * *'   # 05:00 UTC = 08:00 AM Ethiopia Time (ጠዋት 2:00 ሰዓት!)
   workflow_dispatch:
+
 permissions:
   contents: write
+
 jobs:
   ab_daily:
     runs-on: ubuntu-latest
@@ -27,6 +28,7 @@ jobs:
           AB_BOT_TOKEN: ${{ secrets.AB_BOT_TOKEN }}
           AB_CHAT_ID: ${{ secrets.AB_CHAT_ID }}
           AB_CHANNEL_ID: ${{ secrets.AB_CHANNEL_ID }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
         run: python ab_cloud_daily.py
       - name: Save updated leads & post rotation state
         run: |
