@@ -815,14 +815,153 @@
       "niche": "Schools & Training",
       "date": "2026-12-22",
       "grade": "HOT_NO_WEBSITE"
+    },
+    "node_4968426949": {
+      "name": "Madan Dental Clinic",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-24",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "way_787549764": {
+      "name": "Wabe Shebelle Clinic",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-24",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_6627794300": {
+      "name": "Tesfamariam Medium Clinic",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-24",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_13637301410": {
+      "name": "Moonlight Addis Hotel",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-24",
+      "grade": "OK_SKIP"
+    },
+    "node_5962428453": {
+      "name": "Tiga Hotel",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-24",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "way_1594301079": {
+      "name": "Sky Transit Hotel",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-24",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "way_971423123": {
+      "name": "Guest house",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-24",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_1694896846": {
+      "name": "CANVAS LOUNGE Cafe & Restaurant",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-24",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_4789789921": {
+      "name": "Sudanese Restaurant",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-24",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_14004311595": {
+      "name": "Z Boss Pastry & Restaurant",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-24",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "way_203602578": {
+      "name": "Rainbow Exclusive Car Rental & Tour Services PLC",
+      "niche": "Car Rental",
+      "date": "2026-12-24",
+      "grade": "WARM_REDESIGN"
+    },
+    "node_6611793585": {
+      "name": "Jemal (JB) car rental service",
+      "niche": "Car Rental",
+      "date": "2026-12-24",
+      "grade": "OK_SKIP"
+    },
+    "node_1435213276": {
+      "name": "Ashenge Tour, Travel and Car Rental",
+      "niche": "Car Rental",
+      "date": "2026-12-24",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_6013232087": {
+      "name": "WMA Car Rental & Cleaning Service",
+      "niche": "Car Rental",
+      "date": "2026-12-24",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_5416598121": {
+      "name": "K Electronics",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-24",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_7805939585": {
+      "name": "Donut Electronics",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-24",
+      "grade": "OK_SKIP"
+    },
+    "node_11250457237": {
+      "name": "K Electronics Camera Repair",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-24",
+      "grade": "WARM_REDESIGN"
+    },
+    "node_4544800087": {
+      "name": "International Boutique",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-24",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "way_51001228": {
+      "name": "Lycée Guébré-Mariam (French School)",
+      "niche": "Schools & Training",
+      "date": "2026-12-24",
+      "grade": "OK_SKIP"
+    },
+    "way_42974934": {
+      "name": "Addis ketema Secondary School አዲስ ከተማ ሁለተኛ ደረጃ ት/ቤት",
+      "niche": "Schools & Training",
+      "date": "2026-12-24",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "way_43557846": {
+      "name": "German Embassy School / Deutsche Schule Addis Abeba",
+      "niche": "Schools & Training",
+      "date": "2026-12-24",
+      "grade": "OK_SKIP"
+    },
+    "way_50833515": {
+      "name": "St. Mary's University College",
+      "niche": "Schools & Training",
+      "date": "2026-12-24",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_8361171017": {
+      "name": "Selam Technical and Vocational College",
+      "niche": "Schools & Training",
+      "date": "2026-12-24",
+      "grade": "HOT_NO_WEBSITE"
     }
   },
   "last_auto_date": "",
-  "last_pdf_date": "2026-12-22",
-  "last_post_date": "2026-12-22",
-  "post_index": 1,
+  "last_pdf_date": "2026-12-24",
+  "last_post_date": "2026-12-24",
+  "post_index": 2,
   "used_post_hashes": [
-    "cc0e053e17512260"
+    "cc0e053e17512260",
+    "4c371f039ec7e9ac"
   ],
   "used_ai_topics": []
 }
