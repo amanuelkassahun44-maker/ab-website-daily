@@ -953,15 +953,106 @@
       "niche": "Schools & Training",
       "date": "2026-12-24",
       "grade": "HOT_NO_WEBSITE"
+    },
+    "node_1594430096": {
+      "name": "Dagem Yilma Higher Clinic",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-25",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_1594492576": {
+      "name": "Arsho Medical Laboratory",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-25",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_1594492578": {
+      "name": "BGM Mothers and Children Clinic",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-25",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_2921841167": {
+      "name": "top ten hotel",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-25",
+      "grade": "WARM_REDESIGN"
+    },
+    "node_3099989929": {
+      "name": "Lomi Guest House",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-25",
+      "grade": "WARM_REDESIGN"
+    },
+    "node_3241845662": {
+      "name": "Monarch Hotel",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-25",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_446766168": {
+      "name": "Royal House",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-25",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_446766169": {
+      "name": "Ten Ten",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-25",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_446766171": {
+      "name": "Peoney Garden;Bean Addis",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-25",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_798691230": {
+      "name": "East Smart Collection",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-25",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_798691248": {
+      "name": "Elkad Style",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-25",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_800512238": {
+      "name": "Worku Electronics",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-25",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_1726630090": {
+      "name": "Mekane-Yesus Seminary",
+      "niche": "Schools & Training",
+      "date": "2026-12-25",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_2318240815": {
+      "name": "Sene 9 public school",
+      "niche": "Schools & Training",
+      "date": "2026-12-25",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_4123949893": {
+      "name": "Mekanisa Deaf School",
+      "niche": "Schools & Training",
+      "date": "2026-12-25",
+      "grade": "HOT_NO_WEBSITE"
     }
   },
   "last_auto_date": "",
-  "last_pdf_date": "2026-12-24",
-  "last_post_date": "2026-12-24",
-  "post_index": 2,
+  "last_pdf_date": "2026-12-25",
+  "last_post_date": "2026-12-25",
+  "post_index": 3,
   "used_post_hashes": [
     "cc0e053e17512260",
-    "4c371f039ec7e9ac"
+    "4c371f039ec7e9ac",
+    "91a26a09a65bd169"
   ],
   "used_ai_topics": []
 }
