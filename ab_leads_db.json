@@ -1043,16 +1043,107 @@
       "niche": "Schools & Training",
       "date": "2026-12-25",
       "grade": "HOT_NO_WEBSITE"
+    },
+    "node_1690570786": {
+      "name": "Bethesida Higher Clinic",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-26",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_2096525094": {
+      "name": "Air Port dental clinic",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-26",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_3207352242": {
+      "name": "Tabor Medium Clinic",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-26",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_3293032951": {
+      "name": "Debebe Tekle Hotel",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-26",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_3764372641": {
+      "name": "Sheba Guest House",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-26",
+      "grade": "WARM_REDESIGN"
+    },
+    "node_445313460": {
+      "name": "Sky Hotel",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-26",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_470321669": {
+      "name": "Kaldi's Coffee",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-26",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_531342085": {
+      "name": "Sweet Cafe",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-26",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_538352192": {
+      "name": "Bonjour",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-26",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_801035484": {
+      "name": "ራምሴ ጫማ",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-26",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_844762226": {
+      "name": "Nahomie Fashion",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-26",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_846942721": {
+      "name": "Hanna Building Materials Shop",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-26",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_4241283064": {
+      "name": "FetAwerari HabeteGiorgis",
+      "niche": "Schools & Training",
+      "date": "2026-12-26",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_4258312020": {
+      "name": "Higher 23 Preparatory School",
+      "niche": "Schools & Training",
+      "date": "2026-12-26",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_4258312021": {
+      "name": "Mekdela Elementary School",
+      "niche": "Schools & Training",
+      "date": "2026-12-26",
+      "grade": "HOT_NO_WEBSITE"
     }
   },
   "last_auto_date": "",
-  "last_pdf_date": "2026-12-25",
-  "last_post_date": "2026-12-25",
-  "post_index": 3,
+  "last_pdf_date": "2026-12-26",
+  "last_post_date": "2026-12-26",
+  "post_index": 4,
   "used_post_hashes": [
     "cc0e053e17512260",
     "4c371f039ec7e9ac",
-    "91a26a09a65bd169"
+    "91a26a09a65bd169",
+    "62495ba0a58b5fdb"
   ],
   "used_ai_topics": []
 }
