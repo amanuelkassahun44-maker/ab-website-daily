@@ -1133,17 +1133,108 @@
       "niche": "Schools & Training",
       "date": "2026-12-26",
       "grade": "HOT_NO_WEBSITE"
+    },
+    "node_4221673491": {
+      "name": "Dr. Aemiro Higher Clinic",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-27",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_4285949890": {
+      "name": "Dr. Abdurahman Duri Specialized Clinic Internal Medicine",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-27",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_4306074591": {
+      "name": "Seyoum Special Eye Clinic",
+      "niche": "Clinics & Dental",
+      "date": "2026-12-27",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_528189593": {
+      "name": "3 ኤፍ ፈርኒቸር ፋብሪካ",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-27",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_547972069": {
+      "name": "Baks Hotel Appartement",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-27",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_598182728": {
+      "name": "Temudas Pension",
+      "niche": "Hotels & Guest Houses",
+      "date": "2026-12-27",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_541907641": {
+      "name": "Belvedere",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-27",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_557955150": {
+      "name": "Selam Restaurant",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-27",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_631826608": {
+      "name": "Top View",
+      "niche": "Cafes & Restaurants",
+      "date": "2026-12-27",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_846942734": {
+      "name": "Clothes Shops (Grouped)",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-27",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_847244231": {
+      "name": "Ethelco Shop (Philips)",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-27",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_849492925": {
+      "name": "Hardware, Gas Bottles, Building Material",
+      "niche": "Shops & Hardware",
+      "date": "2026-12-27",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_4298877494": {
+      "name": "Ethiopian Civil Service College",
+      "niche": "Schools & Training",
+      "date": "2026-12-27",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_4319747695": {
+      "name": "KB International Driving License School",
+      "niche": "Schools & Training",
+      "date": "2026-12-27",
+      "grade": "HOT_NO_WEBSITE"
+    },
+    "node_4319799191": {
+      "name": "SHIBU EJERSA ELEMENTARY SCHOOL",
+      "niche": "Schools & Training",
+      "date": "2026-12-27",
+      "grade": "HOT_NO_WEBSITE"
     }
   },
   "last_auto_date": "",
-  "last_pdf_date": "2026-12-26",
-  "last_post_date": "2026-12-26",
-  "post_index": 4,
+  "last_pdf_date": "2026-12-27",
+  "last_post_date": "2026-12-27",
+  "post_index": 5,
   "used_post_hashes": [
     "cc0e053e17512260",
     "4c371f039ec7e9ac",
     "91a26a09a65bd169",
-    "62495ba0a58b5fdb"
+    "62495ba0a58b5fdb",
+    "bc1463765c63f574"
   ],
   "used_ai_topics": []
 }
