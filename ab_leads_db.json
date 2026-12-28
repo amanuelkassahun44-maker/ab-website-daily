@@ -1223,18 +1223,154 @@
       "niche": "Schools & Training",
       "date": "2026-12-27",
       "grade": "HOT_NO_WEBSITE"
+    },
+    "node_1592292265": {
+      "name": "Zodiac Higher Clinic",
+      "niche": "Clinics & Dental",
+      "city": "Addis Ababa",
+      "date": "2026-12-28",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_7589378885": {
+      "name": "ሀሌሉያ የውስጥ ደዌ ስፔሻሊቲ ክሊኒክ",
+      "niche": "Clinics & Dental",
+      "city": "Addis Ababa",
+      "date": "2026-12-28",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_8013884587": {
+      "name": "ዶር. ጌታቸው መካክለኛ የጥርስ ህክምና",
+      "niche": "Clinics & Dental",
+      "city": "Addis Ababa",
+      "date": "2026-12-28",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_4278011089": {
+      "name": "Wudasie hotel",
+      "niche": "Hotels & Guest Houses",
+      "city": "Addis Ababa",
+      "date": "2026-12-28",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_4801875627": {
+      "name": "ጥሩ ቤት እንግዳ ማረፊያ",
+      "niche": "Hotels & Guest Houses",
+      "city": "Addis Ababa",
+      "date": "2026-12-28",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_5318860921": {
+      "name": "እናት የእንግዳ ማረፊያ",
+      "niche": "Hotels & Guest Houses",
+      "city": "Addis Ababa",
+      "date": "2026-12-28",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_784693177": {
+      "name": "Assiha Restaurant",
+      "niche": "Cafes & Restaurants",
+      "city": "Addis Ababa",
+      "date": "2026-12-28",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_852868564": {
+      "name": "Sweet Pastry & Café",
+      "niche": "Cafes & Restaurants",
+      "city": "Addis Ababa",
+      "date": "2026-12-28",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_852868577": {
+      "name": "Choma",
+      "niche": "Cafes & Restaurants",
+      "city": "Addis Ababa",
+      "date": "2026-12-28",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_5922252687": {
+      "name": "ኖቻ ምጣድ መሸጫና ማደሻ",
+      "niche": "Shops & Hardware",
+      "city": "Addis Ababa",
+      "date": "2026-12-28",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_6009938785": {
+      "name": "CMC,Altad",
+      "niche": "Shops & Hardware",
+      "city": "Addis Ababa",
+      "date": "2026-12-28",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_6341980485": {
+      "name": "ነባ ትሬዲንግ",
+      "niche": "Shops & Hardware",
+      "city": "Addis Ababa",
+      "date": "2026-12-28",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_6652618033": {
+      "name": "Evo Fashion Design Academy",
+      "niche": "Schools & Training",
+      "city": "Addis Ababa",
+      "date": "2026-12-28",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_7105321289": {
+      "name": "ሲልከን ቫሊ ኮሌጅ",
+      "niche": "Schools & Training",
+      "city": "Addis Ababa",
+      "date": "2026-12-28",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "way_28849796": {
+      "name": "Ginbot 20 Senior Secondary School",
+      "niche": "Schools & Training",
+      "city": "Addis Ababa",
+      "date": "2026-12-28",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
     }
   },
   "last_auto_date": "",
-  "last_pdf_date": "2026-12-27",
-  "last_post_date": "2026-12-27",
-  "post_index": 5,
+  "last_pdf_date": "2026-12-28",
+  "last_post_date": "2026-12-28",
+  "post_index": 6,
   "used_post_hashes": [
     "cc0e053e17512260",
     "4c371f039ec7e9ac",
     "91a26a09a65bd169",
     "62495ba0a58b5fdb",
-    "bc1463765c63f574"
+    "bc1463765c63f574",
+    "425b8a857941fe45"
   ],
   "used_ai_topics": []
 }
