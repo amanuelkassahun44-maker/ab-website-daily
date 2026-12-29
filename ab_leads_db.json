@@ -1358,19 +1358,155 @@
       "grade": "HOT_NO_WEBSITE",
       "has_phone": true,
       "has_social": false
+    },
+    "node_8714450717": {
+      "name": "ሀይሌ ጋርመንት የምስራች ለሕዝብ ሁሉ ቤተክርስቲያን",
+      "niche": "Clinics & Dental",
+      "city": "Addis Ababa",
+      "date": "2026-12-29",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_8714450817": {
+      "name": "ኬቲ የጥርስ ክሊኒክ",
+      "niche": "Clinics & Dental",
+      "city": "Addis Ababa",
+      "date": "2026-12-29",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_8714654617": {
+      "name": "ኬቲ የጥርስ ህክምና",
+      "niche": "Clinics & Dental",
+      "city": "Addis Ababa",
+      "date": "2026-12-29",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_5561964721": {
+      "name": "Konjo Guesthouse",
+      "niche": "Hotels & Guest Houses",
+      "city": "Addis Ababa",
+      "date": "2026-12-29",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_5592821921": {
+      "name": "Tigist Teferi ትዕግስት ተፈሪ",
+      "niche": "Hotels & Guest Houses",
+      "city": "Addis Ababa",
+      "date": "2026-12-29",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_5789581553": {
+      "name": "Demissie zewde ደምሴ ዘዉዴ",
+      "niche": "Hotels & Guest Houses",
+      "city": "Addis Ababa",
+      "date": "2026-12-29",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_856828470": {
+      "name": "Sol Tina",
+      "niche": "Cafes & Restaurants",
+      "city": "Addis Ababa",
+      "date": "2026-12-29",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_866550928": {
+      "name": "Bonna Annee Restaurant",
+      "niche": "Cafes & Restaurants",
+      "city": "Addis Ababa",
+      "date": "2026-12-29",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_894039312": {
+      "name": "Pizza Di Napoli Restaurant",
+      "niche": "Cafes & Restaurants",
+      "city": "Addis Ababa",
+      "date": "2026-12-29",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_6341980585": {
+      "name": "አስቴር የባኞ ቤት እና የቧንቧ ዕቃዎች",
+      "niche": "Shops & Hardware",
+      "city": "Addis Ababa",
+      "date": "2026-12-29",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_6421222286": {
+      "name": "ኤላ ኮስሞቲክስ",
+      "niche": "Shops & Hardware",
+      "city": "Addis Ababa",
+      "date": "2026-12-29",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_6708108588": {
+      "name": "ቶም ቴክ",
+      "niche": "Shops & Hardware",
+      "city": "Addis Ababa",
+      "date": "2026-12-29",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": true
+    },
+    "way_42974757": {
+      "name": "Yekatit 23 Secondary School የካቲት 23 ሁለተኛ ደረጃ ት/ቤት",
+      "niche": "Schools & Training",
+      "city": "Addis Ababa",
+      "date": "2026-12-29",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "way_42974920": {
+      "name": "Medhanialem Preparatory School",
+      "niche": "Schools & Training",
+      "city": "Addis Ababa",
+      "date": "2026-12-29",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "way_42974933": {
+      "name": "Halleluya primary school ሃሌሉያ የመጀመሪያ ት/ቤት",
+      "niche": "Schools & Training",
+      "city": "Addis Ababa",
+      "date": "2026-12-29",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
     }
   },
   "last_auto_date": "",
-  "last_pdf_date": "2026-12-28",
-  "last_post_date": "2026-12-28",
-  "post_index": 6,
+  "last_pdf_date": "2026-12-29",
+  "last_post_date": "2026-12-29",
+  "post_index": 7,
   "used_post_hashes": [
     "cc0e053e17512260",
     "4c371f039ec7e9ac",
     "91a26a09a65bd169",
     "62495ba0a58b5fdb",
     "bc1463765c63f574",
-    "425b8a857941fe45"
+    "425b8a857941fe45",
+    "e0db5893568d74b4"
   ],
   "used_ai_topics": []
 }
