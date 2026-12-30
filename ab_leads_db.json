@@ -1493,12 +1493,147 @@
       "grade": "HOT_NO_WEBSITE",
       "has_phone": true,
       "has_social": false
+    },
+    "node_9985273019": {
+      "name": "Sholla Ber Medium Clinic",
+      "niche": "Clinics & Dental",
+      "city": "Addis Ababa",
+      "date": "2026-12-30",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "way_42656243": {
+      "name": "Amanuel-Hospital",
+      "niche": "Clinics & Dental",
+      "city": "Addis Ababa",
+      "date": "2026-12-30",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "way_44679051": {
+      "name": "Ethiopian Federal Police Commission Referal Hospital | የኢትዮጵያ ፌደራል ፖሊስ ሆስፒታል",
+      "niche": "Clinics & Dental",
+      "city": "Addis Ababa",
+      "date": "2026-12-30",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_5880274485": {
+      "name": "የሙሳ መሐመድ ቤት",
+      "niche": "Hotels & Guest Houses",
+      "city": "Addis Ababa",
+      "date": "2026-12-30",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_5911892785": {
+      "name": "Aaran Hotel",
+      "niche": "Hotels & Guest Houses",
+      "city": "Addis Ababa",
+      "date": "2026-12-30",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_5918068890": {
+      "name": "Toronto",
+      "niche": "Hotels & Guest Houses",
+      "city": "Addis Ababa",
+      "date": "2026-12-30",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_901495559": {
+      "name": "ቦን ካፌ እና ሬስቶራንት",
+      "niche": "Cafes & Restaurants",
+      "city": "Addis Ababa",
+      "date": "2026-12-30",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_911012805": {
+      "name": "Kaldi's Coffee",
+      "niche": "Cafes & Restaurants",
+      "city": "Addis Ababa",
+      "date": "2026-12-30",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_912018491": {
+      "name": "Sunbird cafe",
+      "niche": "Cafes & Restaurants",
+      "city": "Addis Ababa",
+      "date": "2026-12-30",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_8465832217": {
+      "name": "ራም ፋሚሊ ኢንጅነሪንግ",
+      "niche": "Shops & Hardware",
+      "city": "Addis Ababa",
+      "date": "2026-12-30",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_8874135118": {
+      "name": "ታይኒ ትሬዠርስ",
+      "niche": "Shops & Hardware",
+      "city": "Addis Ababa",
+      "date": "2026-12-30",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": true
+    },
+    "node_11245493538": {
+      "name": "ማርኪደ ፈርኒቸር",
+      "niche": "Shops & Hardware",
+      "city": "Addis Ababa",
+      "date": "2026-12-30",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "way_49870358": {
+      "name": "Abyssinia Primary School",
+      "niche": "Schools & Training",
+      "city": "Addis Ababa",
+      "date": "2026-12-30",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "way_49870417": {
+      "name": "Eshet Primary School",
+      "niche": "Schools & Training",
+      "city": "Addis Ababa",
+      "date": "2026-12-30",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "way_151480440": {
+      "name": "Africa Beza University College",
+      "niche": "Schools & Training",
+      "city": "Addis Ababa",
+      "date": "2026-12-30",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
     }
   },
   "last_auto_date": "",
-  "last_pdf_date": "2026-12-29",
-  "last_post_date": "2026-12-29",
-  "post_index": 7,
+  "last_pdf_date": "2026-12-30",
+  "last_post_date": "2026-12-30",
+  "post_index": 8,
   "used_post_hashes": [
     "cc0e053e17512260",
     "4c371f039ec7e9ac",
@@ -1506,7 +1641,8 @@
     "62495ba0a58b5fdb",
     "bc1463765c63f574",
     "425b8a857941fe45",
-    "e0db5893568d74b4"
+    "e0db5893568d74b4",
+    "1134ebd5e5d83603"
   ],
   "used_ai_topics": []
 }
