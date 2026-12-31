@@ -1628,12 +1628,147 @@
       "grade": "HOT_NO_WEBSITE",
       "has_phone": true,
       "has_social": false
+    },
+    "way_44679053": {
+      "name": "Dejazmach Balcha Abanefso Hospital",
+      "niche": "Clinics & Dental",
+      "city": "Addis Ababa",
+      "date": "2026-12-31",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "way_49870467": {
+      "name": "St.Paul Hospital",
+      "niche": "Clinics & Dental",
+      "city": "Addis Ababa",
+      "date": "2026-12-31",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "way_49911408": {
+      "name": "Ras Desta Damtew",
+      "niche": "Clinics & Dental",
+      "city": "Addis Ababa",
+      "date": "2026-12-31",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_5966514823": {
+      "name": "የአቶ ሰብስቤ ወ/ፃድቅ መኖሪያ ቤት",
+      "niche": "Hotels & Guest Houses",
+      "city": "Addis Ababa",
+      "date": "2026-12-31",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_6010009985": {
+      "name": "Tsehay Hotel",
+      "niche": "Hotels & Guest Houses",
+      "city": "Addis Ababa",
+      "date": "2026-12-31",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_6269898185": {
+      "name": "AFARENSIS International Hotel አፋረንሲስ አለምአቀፍ ሆቴል",
+      "niche": "Hotels & Guest Houses",
+      "city": "Addis Ababa",
+      "date": "2026-12-31",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_912018583": {
+      "name": "Kaldi's Coffee",
+      "niche": "Cafes & Restaurants",
+      "city": "Addis Ababa",
+      "date": "2026-12-31",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_923943168": {
+      "name": "Geneva Cafe",
+      "niche": "Cafes & Restaurants",
+      "city": "Addis Ababa",
+      "date": "2026-12-31",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_923943171": {
+      "name": "Castelli",
+      "niche": "Cafes & Restaurants",
+      "city": "Addis Ababa",
+      "date": "2026-12-31",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_12302143401": {
+      "name": "Ahadu Kitchen Appliances",
+      "niche": "Shops & Hardware",
+      "city": "Addis Ababa",
+      "date": "2026-12-31",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_13997208499": {
+      "name": "Yene Habesha",
+      "niche": "Shops & Hardware",
+      "city": "Addis Ababa",
+      "date": "2026-12-31",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": true
+    },
+    "way_406391719": {
+      "name": "Uni Mag PLC",
+      "niche": "Shops & Hardware",
+      "city": "Addis Ababa",
+      "date": "2026-12-31",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "way_155010428": {
+      "name": "School of Americana",
+      "niche": "Schools & Training",
+      "city": "Addis Ababa",
+      "date": "2026-12-31",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "way_155010429": {
+      "name": "St. George Primary & Secondary School",
+      "niche": "Schools & Training",
+      "city": "Addis Ababa",
+      "date": "2026-12-31",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "way_161438393": {
+      "name": "Musse Primary Public School",
+      "niche": "Schools & Training",
+      "city": "Addis Ababa",
+      "date": "2026-12-31",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
     }
   },
   "last_auto_date": "",
-  "last_pdf_date": "2026-12-30",
-  "last_post_date": "2026-12-30",
-  "post_index": 8,
+  "last_pdf_date": "2026-12-31",
+  "last_post_date": "2026-12-31",
+  "post_index": 9,
   "used_post_hashes": [
     "cc0e053e17512260",
     "4c371f039ec7e9ac",
@@ -1642,7 +1777,8 @@
     "bc1463765c63f574",
     "425b8a857941fe45",
     "e0db5893568d74b4",
-    "1134ebd5e5d83603"
+    "1134ebd5e5d83603",
+    "4564b2f8cfd59e47"
   ],
   "used_ai_topics": []
 }
