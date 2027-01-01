@@ -1763,12 +1763,165 @@
       "grade": "HOT_NO_WEBSITE",
       "has_phone": true,
       "has_social": false
+    },
+    "way_50833502": {
+      "name": "Zewditu Memorial Hospital ዘውዲቱ መታሰቢያ ሆስፒታል",
+      "niche": "Clinics & Dental",
+      "city": "Addis Ababa",
+      "date": "2027-01-01",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "way_50833561": {
+      "name": "Bethezata Hospital ቤተዛታ ሆስፒታል",
+      "niche": "Clinics & Dental",
+      "city": "Addis Ababa",
+      "date": "2027-01-01",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "way_60545996": {
+      "name": "Brass MCH hospital",
+      "niche": "Clinics & Dental",
+      "city": "Addis Ababa",
+      "date": "2027-01-01",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_6332800287": {
+      "name": "TEBABER REAL STATE",
+      "niche": "Hotels & Guest Houses",
+      "city": "Addis Ababa",
+      "date": "2027-01-01",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_6441987485": {
+      "name": "ሀብኃይለ ቤት",
+      "niche": "Hotels & Guest Houses",
+      "city": "Addis Ababa",
+      "date": "2027-01-01",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_6480091213": {
+      "name": "MY FAMILY HOME",
+      "niche": "Hotels & Guest Houses",
+      "city": "Addis Ababa",
+      "date": "2027-01-01",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_923951338": {
+      "name": "Hermon cafè & Restaurant",
+      "niche": "Cafes & Restaurants",
+      "city": "Addis Ababa",
+      "date": "2027-01-01",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_1149443370": {
+      "name": "Münch German Bakery",
+      "niche": "Cafes & Restaurants",
+      "city": "Addis Ababa",
+      "date": "2027-01-01",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_1207169363": {
+      "name": "ፍላሚንጎ ባርና ሬስቶራንት",
+      "niche": "Cafes & Restaurants",
+      "city": "Addis Ababa",
+      "date": "2027-01-01",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_6765592185": {
+      "name": "ኢማርትዞን ጋጀትስ",
+      "niche": "Shops & Hardware",
+      "city": "Addis Ababa",
+      "date": "2027-01-01",
+      "grade": "WARM_REDESIGN",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_7174964427": {
+      "name": "Lomi Addis Fashion",
+      "niche": "Shops & Hardware",
+      "city": "Addis Ababa",
+      "date": "2027-01-01",
+      "grade": "OK_SKIP",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_7897411685": {
+      "name": "ኤቢ ኣግሪኮን",
+      "niche": "Shops & Hardware",
+      "city": "Addis Ababa",
+      "date": "2027-01-01",
+      "grade": "WARM_REDESIGN",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_14472367127": {
+      "name": "Velora Spa & Hammam",
+      "niche": "Shops & Hardware",
+      "city": "Addis Ababa",
+      "date": "2027-01-01",
+      "grade": "OK_SKIP",
+      "has_phone": true,
+      "has_social": true
+    },
+    "way_71506324": {
+      "name": "KeeKoo Design (Traditional Upper Class Clothes and More)",
+      "niche": "Shops & Hardware",
+      "city": "Addis Ababa",
+      "date": "2027-01-01",
+      "grade": "WARM_REDESIGN",
+      "has_phone": true,
+      "has_social": false
+    },
+    "way_196082663": {
+      "name": "Agaziyan Primary School",
+      "niche": "Schools & Training",
+      "city": "Addis Ababa",
+      "date": "2027-01-01",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "way_203602579": {
+      "name": "Tesfa kokeb Primery School",
+      "niche": "Schools & Training",
+      "city": "Addis Ababa",
+      "date": "2027-01-01",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_5306507321": {
+      "name": "ሂልቶፕስ የእውቀት መንደር Hiltops Knowledge Village",
+      "niche": "Schools & Training",
+      "city": "Addis Ababa",
+      "date": "2027-01-01",
+      "grade": "WARM_REDESIGN",
+      "has_phone": true,
+      "has_social": false
     }
   },
   "last_auto_date": "",
-  "last_pdf_date": "2026-12-31",
-  "last_post_date": "2026-12-31",
-  "post_index": 9,
+  "last_pdf_date": "2027-01-01",
+  "last_post_date": "2027-01-01",
+  "post_index": 10,
   "used_post_hashes": [
     "cc0e053e17512260",
     "4c371f039ec7e9ac",
@@ -1778,7 +1931,8 @@
     "425b8a857941fe45",
     "e0db5893568d74b4",
     "1134ebd5e5d83603",
-    "4564b2f8cfd59e47"
+    "4564b2f8cfd59e47",
+    "5309382f624302d8"
   ],
   "used_ai_topics": []
 }
