@@ -1916,12 +1916,165 @@
       "grade": "WARM_REDESIGN",
       "has_phone": true,
       "has_social": false
+    },
+    "way_61192288": {
+      "name": "Myungsung Christian Medical Center (Korean Hospital)",
+      "niche": "Clinics & Dental",
+      "city": "Addis Ababa",
+      "date": "2027-01-02",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "way_65699519": {
+      "name": "Addis Cardiac Hospital",
+      "niche": "Clinics & Dental",
+      "city": "Addis Ababa",
+      "date": "2027-01-02",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "way_72730461": {
+      "name": "Hayat Hospital",
+      "niche": "Clinics & Dental",
+      "city": "Addis Ababa",
+      "date": "2027-01-02",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_6867538885": {
+      "name": "ገዛኋኝ ጥላሁን",
+      "niche": "Hotels & Guest Houses",
+      "city": "Addis Ababa",
+      "date": "2027-01-02",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_6950263186": {
+      "name": "ዲዶን ቤት 1",
+      "niche": "Hotels & Guest Houses",
+      "city": "Addis Ababa",
+      "date": "2027-01-02",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_6980183685": {
+      "name": "አምባሳደር ሆቴል",
+      "niche": "Hotels & Guest Houses",
+      "city": "Addis Ababa",
+      "date": "2027-01-02",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_1423857719": {
+      "name": "Arirang Korean Restaurant",
+      "niche": "Cafes & Restaurants",
+      "city": "Addis Ababa",
+      "date": "2027-01-02",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_1588546639": {
+      "name": "ሳሪስ ሊና ካፌ እና ሬስቶራንት",
+      "niche": "Cafes & Restaurants",
+      "city": "Addis Ababa",
+      "date": "2027-01-02",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_1588588033": {
+      "name": "Totot Traditional food Hall",
+      "niche": "Cafes & Restaurants",
+      "city": "Addis Ababa",
+      "date": "2027-01-02",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_7887737415": {
+      "name": "VIP Romance Turkish Fashion",
+      "niche": "Shops & Hardware",
+      "city": "Adama",
+      "date": "2027-01-02",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_11215668838": {
+      "name": "KOOSMOOTIKSII SA'AAD",
+      "niche": "Shops & Hardware",
+      "city": "Adama",
+      "date": "2027-01-02",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_13991875601": {
+      "name": "Roba's Furniture",
+      "niche": "Shops & Hardware",
+      "city": "Adama",
+      "date": "2027-01-02",
+      "grade": "HOT_NO_WEBSITE",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_6171695316": {
+      "name": "ብራይትሳይድ ኢንተርናሽናል አካዳሚ",
+      "niche": "Schools & Training",
+      "city": "Addis Ababa",
+      "date": "2027-01-02",
+      "grade": "WARM_REDESIGN",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_6201389890": {
+      "name": "ብራይትሳይድ ኢንተርናሽናል አካዳሚ",
+      "niche": "Schools & Training",
+      "city": "Addis Ababa",
+      "date": "2027-01-02",
+      "grade": "WARM_REDESIGN",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_6859609986": {
+      "name": "ዋን ፕላኔት ኢንተርናሽናል",
+      "niche": "Schools & Training",
+      "city": "Addis Ababa",
+      "date": "2027-01-02",
+      "grade": "OK_SKIP",
+      "has_phone": true,
+      "has_social": false
+    },
+    "node_9154253217": {
+      "name": "ኡርጂ በሪ ትምህርት ቤት",
+      "niche": "Schools & Training",
+      "city": "Addis Ababa",
+      "date": "2027-01-02",
+      "grade": "OK_SKIP",
+      "has_phone": true,
+      "has_social": false
+    },
+    "way_195696434": {
+      "name": "Intellectual Schools",
+      "niche": "Schools & Training",
+      "city": "Addis Ababa",
+      "date": "2027-01-02",
+      "grade": "WARM_REDESIGN",
+      "has_phone": true,
+      "has_social": false
     }
   },
   "last_auto_date": "",
-  "last_pdf_date": "2027-01-01",
-  "last_post_date": "2027-01-01",
-  "post_index": 10,
+  "last_pdf_date": "2027-01-02",
+  "last_post_date": "2027-01-02",
+  "post_index": 11,
   "used_post_hashes": [
     "cc0e053e17512260",
     "4c371f039ec7e9ac",
@@ -1932,7 +2085,8 @@
     "e0db5893568d74b4",
     "1134ebd5e5d83603",
     "4564b2f8cfd59e47",
-    "5309382f624302d8"
+    "5309382f624302d8",
+    "06dfad06a5f8c25e"
   ],
   "used_ai_topics": []
 }
